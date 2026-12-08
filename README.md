@@ -95,7 +95,7 @@ You should see it with a status `Booting` and finally `Ready` if you look at `dt
 ```
        | Hardware |   Type    | Model |  Status  | Hostname 
 ---    | -------- | --------- | ----- | -------- | ---------
-[VBOT] |  virtual | duckiebot | DB21J |  Ready   | [VBOT].local
+ROBOT_NAME |  virtual | duckiebot | DB21J |  Ready   | ROBOT_NAME.local
 ```
 
 Now that your virtual robot is ready you can start the Duckiematrix. From this exercise directory do:
