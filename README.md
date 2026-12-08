@@ -87,7 +87,7 @@ where `[VBOT]` is the hostname. It can be anything you like, with [some constrai
 Then you can start your virtual robot with the command:
 
 ```
-dts duckiebot virtual start [VBOT]
+dts duckiebot virtual start ROBOT_NAME
 ```
 
 You should see it with a status `Booting` and finally `Ready` if you look at `dts fleet discover`: 
