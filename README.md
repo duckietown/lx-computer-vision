@@ -33,7 +33,7 @@ This exercise is meant to be run with the `ente` version of the shell commands. 
 
 - 💻 Make sure all the Docker images on your computer are up to date: `dts desktop update`
 
-- 🚙 Update your Duckiebot: `dts duckiebot update ROBOTNAME` (where `ROBOTNAME` is the name of your (real or virtual - more on this later) Duckiebot chosen during the initialization procedure.)
+- 🚙 Update your Duckiebot: `dts duckiebot update ROBOT_NAME` (where `ROBOT_NAME` is the name of your (real or virtual - more on this later) Duckiebot chosen during the initialization procedure.)
 
 ## 3. Calibrate your camera
 
