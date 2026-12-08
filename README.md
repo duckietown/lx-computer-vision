@@ -94,7 +94,7 @@ where `[VBOT]` is the hostname. It can be anything you like, with [some constrai
 Then you can start your virtual robot with the command:
 
 ```
-dts duckiebot virtual start [VBOT]
+dts duckiebot virtual start ROBOT_NAME
 ```
 
 You should see it with a status `Booting` and finally `Ready` if you look at `dts fleet discover`: 
@@ -102,14 +102,14 @@ You should see it with a status `Booting` and finally `Ready` if you look at `dt
 ```
        | Hardware |   Type    | Model |  Status  | Hostname 
 ---    | -------- | --------- | ----- | -------- | ---------
-[VBOT] |  virtual | duckiebot | DB21J |  Ready   | [VBOT].local
+ROBOT_NAME |  virtual | duckiebot | DB21J |  Ready   | ROBOT_NAME.local
 ```
 
 Virtual robots still boot with the ROS 1 stack; start the ROS 2 stack on it explicitly (once per boot):
 
 ```
-dts stack up -H [VBOT] ros2/duckiebot
-dts stack up -H [VBOT] ros2-core/default
+dts stack up -H ROBOT_NAME ros2/duckiebot
+dts stack up -H ROBOT_NAME ros2-core/default
 ```
 
 Now that your virtual robot is ready you can start the Duckiematrix. From this exercise directory do:
