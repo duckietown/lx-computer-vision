@@ -39,7 +39,6 @@ This exercise is meant to be run with the `ente` version of the shell commands. 
 
 ```
 dts stack up -H ROBOT_NAME ros2/duckiebot
-dts stack up -H ROBOT_NAME ros2-core/default
 ```
 
 ## 3. Calibrate your camera
@@ -109,7 +108,6 @@ Virtual robots still boot with the ROS 1 stack; start the ROS 2 stack on it expl
 
 ```
 dts stack up -H ROBOT_NAME ros2/duckiebot
-dts stack up -H ROBOT_NAME ros2-core/default
 ```
 
 Now that your virtual robot is ready you can start the Duckiematrix. From this exercise directory do:
